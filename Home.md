@@ -15,7 +15,7 @@ Some keywords on topics that should be covered:
 
 
 ### NFEGA TSD project backend server
-* Setup of docker
+* [[Docker setup|Proxy-server-deployment-and-configuration]]
 * Installation of microservices
 * Configuration
 * Deployment of keys (vault, self-signed messages)
