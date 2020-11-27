@@ -21,8 +21,28 @@
 
 ## Preparing for services to be deployed and started
 - Initiate database schema from the docker VM
-- Configure the virtual host in the TSD RabbitMQ broker 
+- Configure the virtual host in the TSD RabbitMQ broker
+- Interact with ELIXIR AAI to set up the proxy service with AAI authentication (needed for later config for docker services) 
 
 
-## Install micro-service NFEGA software 
+## Install and configure micro-service NFEGA software 
+- The docker-vm:
+   - Import docker images for the micro services into TSD and into docker instance.
+   - Transfer the docker swarm deployment yaml file from GitHub
+   - Configure env variables in yaml file
+   - Configure paths for critical storage areas
+   - run "docker stack deploy"
 
+- The proxy server:
+   - Nothing to install at the system itself
+   - Pull images
+   - Retrieve docker yaml deployment file
+   - Configure env variables in yaml file
+   - Setup let's encrypt or other solution to handle https req certificate for the web container
+   - run "docker stack deploy"
+
+
+## Connectivity to CEGA
+
+- All connection credentials etc to interact with CEGA must be configured correctly in the proxy-server docker deployement yaml file.
+ 
