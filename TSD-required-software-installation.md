@@ -5,6 +5,7 @@ This task is managed by TSD personal [Docker TSD policy and installation](https:
 # PostgreSQL Installation
 
 Inside TSD (Authorised by TSD personal) log into the VM instance and run the following command in the terminal 
+
 ```
 # sudo yum install -y postgresql-server
 ```
@@ -15,7 +16,7 @@ Inside TSD (Authorised by TSD personal) log into the VM instance and install Pyt
 
 ```
 # sudo yum install -y python3
-``` 
+```
 
 For `crypt4gh` clone the repo in your local machine see 
 [crypt4gh documentation](https://crypt4gh.readthedocs.io/en/latest/setup.html), create a tar file and transfer through 
