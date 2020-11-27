@@ -1,6 +1,6 @@
 The proxy server needs a minimal set of software to be installed before making possible the deployment to happen. These includes two main tools:
-- Docker.
-- PosgreSQL client.
+- Docker
+- PosgreSQL client
 
 Since the USIT machines are mostly running under RHEL, either `yum` or `dnf` package management systems should be used to install software (https://linuxconfig.org/how-to-install-packages-on-redhat-8).
 
