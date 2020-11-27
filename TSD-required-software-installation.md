@@ -1,6 +1,6 @@
 # Docker Installation in TSD
 
-This task is managed by TSD personal [Docker TSD policy and installation](https://www.usit.uio.no/om/organisasjon/itf/ft/intern-doc/tsd-administration/install-docker-vm.html)
+This task is managed by authorised TSD personal [Docker TSD policy and installation](https://www.usit.uio.no/om/organisasjon/itf/ft/intern-doc/tsd-administration/install-docker-vm.html)
 
 # PostgreSQL Installation
 
