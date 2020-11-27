@@ -1,5 +1,3 @@
-# Storyline for doing a deployment from scratch
-
 ## Prerequisites
 
 - Of course you need to have a TSD project to install the service in.
@@ -12,10 +10,19 @@
 
 ## Adapting the systems first before deploying service software
 
-- The docker-vm 
--
-- install the list or required software 
+- The docker-vm: 
+   - install list or required software (docker, postgres-client, python3, crypt4gh)
+   - make sure the system has access to proper entropy source 
+- The proxy-server: 
+   - install list of required software (docker, postgres-client)
+   - the proxy-server needs to be whitelisted to connect to both Rabbit MQ broker (still whitelisted).
+   - Request an TSD File API key (see docker config)
+ 
+
+## Preparing for services to be deployed and started
+- Initiate database schema from the docker VM
+- Configure the virtual host in the TSD RabbitMQ broker 
 
 
-## Preparing for services to be started
-- 
+## Install micro-service NFEGA software 
+
