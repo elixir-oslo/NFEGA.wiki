@@ -1,7 +1,7 @@
 # Welcome to the NFEGA deployment docs wiki!
 
 ### Overview intro docs
-* [[ An overview description of what is needed to deploy from scratch | OverviewDeploymentStory ]]
+* [[ An overview description of what is needed to deploy from scratch | Storyline for doing a deployment from scratch ]]
 
 Some keywords on topics that should be covered:
 
