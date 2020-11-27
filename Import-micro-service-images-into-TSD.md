@@ -8,6 +8,10 @@ All the required micro-services for the TSD docker VM is automatically built by 
 4. The tgz files are then available on the inside in the /tsd/pxx/data/durable/file-api folder
 5. From a commandline in the docker-vm, run the necessary "docker import" commands to load the images into the docker installation.
 
+## The actual micro service docker images to load
+
+- Ingestion/Data-In pipeline microservice - Python version 
+
 
 # Possible future procedure for directly importing docker images
 
