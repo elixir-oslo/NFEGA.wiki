@@ -8,5 +8,7 @@ For the Docker installation, it's difficult to describe the installation procedu
 
 The PostgreSQL client installation is rather simple, for example:
 - `sudo yum install postgresql`
+
 or
+
 - `sudo dnf install postgresql`
