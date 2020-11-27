@@ -7,8 +7,8 @@ There is only one version controlled docker swarm deployment file for all the se
 ## Get the file inside TSD:
 
 1. Download file from GitHub
-2. Upload file using https://data.tst.usit.no to the correct project
-3. Log in and move file from /tsd/pXX/data/durable/file-api to the data/durable/DEPLOYMENT-FOLDER-PATH
+2. Upload file using https://data.tst.usit.no to the correct TSD project
+3. Log in to TSD and move file from /tsd/pXX/data/durable/file-api to the data/durable/DEPLOYMENT-FOLDER-PATH
 
 ## Modify the file:
 
