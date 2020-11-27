@@ -11,12 +11,12 @@
 ## Adapting the systems first before deploying service software
 
 - The docker-vm: 
-   - install list or required software (docker, postgres-client, python3, crypt4gh)
-   - make sure the system has access to proper entropy source 
+   - [[install list or required software (docker, postgres-client, python3, crypt4gh) | TSD required software installation]] Fabian
+   - [[make sure the system has access to proper entropy source | TSD Entropy ]] Dmytro
 - The proxy-server: 
-   - install list of required software (docker, postgres-client)
-   - the proxy-server needs to be whitelisted to connect to both Rabbit MQ broker (still whitelisted).
-   - Request an TSD File API key (see docker config)
+   - [[install list of required software (docker, postgres-client) | Proxy required software installation]] Dmytro
+   - [[the proxy-server needs to be whitelisted to connect to both Rabbit MQ broker (still whitelisted). | Proxy server whitelisting ]] Milen
+   - [[Request an TSD File API key (see docker config) | TSD File API connectivity]] Milen
  
 
 ## Preparing for services to be deployed and started
@@ -27,7 +27,7 @@
 
 ## Install and configure micro-service NFEGA software 
 - The docker-vm:
-   - Import docker images for the micro services into TSD and into docker instance.
+   - [[Import docker images for the micro services into TSD and into docker instance.| Import micro service images into TSD]] Kjell
    - Transfer the docker swarm deployment yaml file from GitHub
    - Configure env variables in yaml file
    - Configure paths for critical storage areas
