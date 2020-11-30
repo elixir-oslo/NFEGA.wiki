@@ -7,3 +7,9 @@ In case of any questions/issues, ELIXIR AAI support can be contacted at aai-cont
 OpenID scopes to be requested:
 * `openid`
 * `ga4gh_passport_v1`
+
+Two configuration elements should be retrieved from this project:
+* OpenID client ID.
+* OpenID secret key.
+
+These elements will be used in the microservices configuration at a later step. 
