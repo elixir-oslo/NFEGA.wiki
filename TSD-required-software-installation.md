@@ -15,4 +15,4 @@ Inside TSD (Authorised by TSD personal) log into the VM instance and run the fol
 Inside TSD (Authorised by TSD personal) log into the VM instance. For `crypt4gh` clone the [repo](https://github.com/elixir-oslo/crypt4gh/releases) in your local machine (see 
 [crypt4gh documentation](https://github.com/elixir-oslo/crypt4gh)), 
 and transfer the pre-build file through 
-[TSD data submission portal](https://data.tsd.usit.no) and follow the installation documentation.
+[TSD data submission portal](https://data.tsd.usit.no) and follow the [installation documentation](https://github.com/elixir-oslo/crypt4gh/releases).
