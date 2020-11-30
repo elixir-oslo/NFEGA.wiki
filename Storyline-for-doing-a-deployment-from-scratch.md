@@ -19,14 +19,14 @@
  
 
 ## Preparing for services to be deployed and started
-- Initiate database schema from the Docker VM.
-- Configure the virtual host in the TSD RabbitMQ broker.
-- Interact with ELIXIR AAI to set up the proxy service with AAI authentication (needed for later config for Docker services).
+- Initiate database schema from the Docker VM. Fabian.
+- Configure the virtual host in the TSD RabbitMQ broker. Fabian.
+- [[Interact with ELIXIR AAI to set up the proxy service with AAI authentication (needed for later config for Docker services). | ELIXIR AAI]] Dmytro.
 
 
 ## Install and configure micro-service NFEGA software 
 - The Docker VM:
-   - [[Import Docker images for the microservices into TSD and into Docker instance.| Import microservice images into TSD]]. Kjell - ready for review - Reviewed (Dmytro)
+   - [[Import Docker images for the microservices into TSD and into Docker instance.| Import microservice images into TSD]] Kjell - ready for review - Reviewed (Dmytro)
    - [[Transfer the Docker Swarm deployment YAML file from GitHub | Docker Swarm deployment file]]. Kjell - ready for review - Reviewed (Dmytro)
    - Configure env variables in YAML file.
    - Configure paths for critical storage areas.
