@@ -26,8 +26,8 @@
 
 ## Install and configure micro-service NFEGA software 
 - The Docker VM:
-   - [[Import Docker images for the microservices into TSD and into Docker instance.| Import microservice images into TSD]]. Kjell - ready for review
-   - [[Transfer the Docker Swarm deployment YAML file from GitHub | Docker Swarm deployment file]]. Kjell - ready for review
+   - [[Import Docker images for the microservices into TSD and into Docker instance.| Import microservice images into TSD]]. Kjell - ready for review - Reviewed (Dmytro)
+   - [[Transfer the Docker Swarm deployment YAML file from GitHub | Docker Swarm deployment file]]. Kjell - ready for review - Reviewed (Dmytro)
    - Configure env variables in YAML file.
    - Configure paths for critical storage areas.
    - Run "docker stack deploy".
