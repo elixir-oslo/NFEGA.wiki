@@ -26,22 +26,22 @@
 
 ## Install and configure micro-service NFEGA software 
 - The Docker VM:
-   - [[Import docker images for the micro services into TSD and into docker instance.| Import micro service images into TSD]] Kjell - ready for review
-   - [[Transfer the docker swarm deployment YAML file from GitHub | DockerVM swarm deployment file]] Kjell - ready for review
-   - Configure env variables in YAML file
-   - Configure paths for critical storage areas
-   - run "docker stack deploy"
+   - [[Import docker images for the micro services into TSD and into docker instance.| Import micro service images into TSD]]. Kjell - ready for review
+   - [[Transfer the Docker Swarm deployment YAML file from GitHub | Docker Swarm deployment file]]. Kjell - ready for review
+   - Configure env variables in YAML file.
+   - Configure paths for critical storage areas.
+   - Run "docker stack deploy".
 
 - The proxy server:
-   - Nothing to install at the system itself
-   - Pull images
-   - Retrieve Docker YAML deployment file
-   - Configure env variables in YAML file
-   - Setup let's encrypt or other solution to handle HTTPS req certificate for the web container
-   - run "docker stack deploy"
+   - Nothing to install at the system itself.
+   - Pull images.
+   - Retrieve Docker YAML deployment file.
+   - Configure env variables in YAML file.
+   - Setup let's encrypt or other solution to handle HTTPS req certificate for the web container.
+   - Run "docker stack deploy".
 
 
 ## Connectivity to CEGA
 
-- All connection credentials etc to interact with CEGA must be configured correctly in the proxy-server docker deployement yaml file.
+- All connection credentials etc to interact with CEGA must be configured correctly in the proxy-server docker deployment YAML file.
  
