@@ -27,17 +27,22 @@
 
 ## Install and configure micro-service NFEGA software 
 - The Docker VM:
+   - Generate/restore master key pair and self signed DOA access key pair
    - [[Import Docker images for the microservices into TSD and into Docker instance.| Import microservice images into TSD]] Kjell - ready for review - Reviewed (Dmytro). LGTM.
-   - [[Transfer the Docker Swarm deployment YAML file from GitHub | Docker Swarm deployment file]]. Kjell - ready for review - Reviewed (Dmytro). Perhaps, we need to expand the section about YAML-file modification. For example, list which services exactly should be left.
-   - Configure env variables in YAML file.
-   - Configure paths for critical storage areas.
+   - [[Transfer the Docker Swarm template deployment YAML file from GitHub | Docker Swarm deployment file]]. Kjell - ready for review - Reviewed (Dmytro). Perhaps, we need to expand the section about YAML-file modification. For example, list which services exactly should be left.
+   - Adopt the yaml template file to the Docker VM context
+        - Configure env variables in YAML file.
+        - Configure paths for critical storage areas.
+        - generate and configure docker secrets.
    - Run "docker stack deploy".
 
 - The proxy server:
    - Pull images.
-   - Retrieve Docker YAML deployment file.
-   - Configure env variables in YAML file.
    - Setup let's encrypt or other solution to handle HTTPS req certificate for the web container.
+   - Retrieve Docker YAML template deployment file.
+   - Adopt the yaml template file to the Proxy server context
+        - Configure env variables in YAML file.
+        - generate and configure docker secrets.   
    - Run "docker stack deploy".
 
 
