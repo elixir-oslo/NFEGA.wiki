@@ -22,6 +22,7 @@
 - Initiate database schema from the Docker VM. Fabian.
 - Configure the virtual host in the TSD RabbitMQ broker. Fabian.
 - [[Interact with ELIXIR AAI to set up the proxy service with AAI authentication (needed for later config for Docker services). | ELIXIR AAI]] Dmytro.
+- Initiate database schema from the Proxy server
 
 
 ## Install and configure micro-service NFEGA software 
@@ -33,7 +34,6 @@
    - Run "docker stack deploy".
 
 - The proxy server:
-   - Nothing to install at the system itself.
    - Pull images.
    - Retrieve Docker YAML deployment file.
    - Configure env variables in YAML file.
