@@ -196,3 +196,5 @@ secrets:
 ```
 
 All the template placeholders (those in `{{...}}`) should be replaced with real values of corresponding env-vars.
+
+Similarly, `/tmp/tsd` and `/tmp/archive` file-system location should be replaced with real paths in TSD storage.
