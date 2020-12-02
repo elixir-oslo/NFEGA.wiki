@@ -39,7 +39,7 @@
 - The proxy server:
    - [[Pull images. | Proxy server Docker images]]
    - [[Setup Let's Encrypt or other solution to handle HTTPS certificate for the web container. | Proxy server HTTPS certificate]]
-   - Retrieve Docker YAML template deployment file.
+   - [Retrieve Docker YAML template deployment file.](https://github.com/neicnordic/LocalEGA-deploy-swarm/)
    - Adopt the YAML template file to the proxy server context
         - Configure env variables in the YAML file.
         - Generate and configure Docker secrets.   
