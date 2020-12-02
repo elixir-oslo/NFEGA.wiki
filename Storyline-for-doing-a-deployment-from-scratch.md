@@ -22,7 +22,7 @@
 - Initiate database schema from the Docker VM. Fabian.
 - Configure the virtual host in the TSD RabbitMQ broker. Fabian.
 - [[Interact with ELIXIR AAI to set up the proxy service with AAI authentication (needed for later config for Docker services). | ELIXIR AAI]]
-- [[Initiate database schema for the Proxy server. | Proxy server database]]
+- [[Initiate database schema for the proxy server. | Proxy server database]]
 
 
 ## Install and configure micro-service NFEGA software 
@@ -40,7 +40,7 @@
    - Pull images.
    - [[Setup Let's Encrypt or other solution to handle HTTPS certificate for the web container. | Proxy server HTTPS certificate]]
    - Retrieve Docker YAML template deployment file.
-   - Adopt the YAML template file to the Proxy server context
+   - Adopt the YAML template file to the proxy server context
         - Configure env variables in the YAML file.
         - Generate and configure Docker secrets.   
    - Run `docker stack deploy`.
@@ -48,5 +48,5 @@
 
 ## Connectivity to CEGA
 
-- All connection credentials etc to interact with CEGA must be configured correctly in the proxy-server docker deployment YAML file.
+- All connection credentials etc. to interact with CEGA must be configured correctly in the proxy server Docker deployment YAML file.
  
