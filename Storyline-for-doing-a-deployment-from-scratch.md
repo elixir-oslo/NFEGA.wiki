@@ -37,7 +37,7 @@
    - Run `docker stack deploy`.
 
 - The proxy server:
-   - Pull images.
+   - [[Pull images. | Proxy server Docker images]]
    - [[Setup Let's Encrypt or other solution to handle HTTPS certificate for the web container. | Proxy server HTTPS certificate]]
    - Retrieve Docker YAML template deployment file.
    - Adopt the YAML template file to the proxy server context
