@@ -30,18 +30,18 @@
    - [[Generate/restore master key pair and self-signed DOA JWT verification key pair. | Keys]]
    - [[Import Docker images for the microservices into TSD and into Docker instance. | Import microservice images into TSD]]
    - [[Transfer the Docker Swarm template deployment YAML file from GitHub. | Docker Swarm deployment file]]
-   - Adopt the yaml template file to the Docker VM context
-        - Configure env variables in YAML file.
+   - Adopt the YAML template file to the Docker VM context
+        - Configure env variables in the YAML file.
         - Configure paths for critical storage areas.
         - Generate and configure Docker secrets.
    - Run "docker stack deploy".
 
 - The proxy server:
    - Pull images.
-   - Setup let's encrypt or other solution to handle HTTPS req certificate for the web container.
+   - [[Setup Let's Encrypt or other solution to handle HTTPS certificate for the web container. | Proxy server HTTPS certificate]]
    - Retrieve Docker YAML template deployment file.
-   - Adopt the yaml template file to the Proxy server context
-        - Configure env variables in YAML file.
+   - Adopt the YAML template file to the Proxy server context
+        - Configure env variables in the YAML file.
         - Generate and configure Docker secrets.   
    - Run "docker stack deploy".
 
