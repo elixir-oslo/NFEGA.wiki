@@ -34,7 +34,7 @@
         - Configure env variables in the YAML file.
         - Configure paths for critical storage areas.
         - Generate and configure Docker secrets.
-   - Run "docker stack deploy".
+   - Run `docker stack deploy`.
 
 - The proxy server:
    - Pull images.
@@ -43,7 +43,7 @@
    - Adopt the YAML template file to the Proxy server context
         - Configure env variables in the YAML file.
         - Generate and configure Docker secrets.   
-   - Run "docker stack deploy".
+   - Run `docker stack deploy`.
 
 
 ## Connectivity to CEGA
