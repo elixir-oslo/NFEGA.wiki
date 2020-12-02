@@ -30,7 +30,7 @@
    - [[Generate/restore master key pair and self-signed DOA JWT verification key pair. | Keys]]
    - [[Import Docker images for the microservices into TSD and into Docker instance. | Import microservice images into TSD]]
    - [[Transfer the Docker Swarm template deployment YAML file from GitHub. | Docker Swarm deployment file]]
-   - Adopt the YAML template file to the Docker VM context:
+   - [[Adopt the YAML template file to the Docker VM context: | TSD Docker VM Docker Stack file]]
         - Configure env variables in the YAML file.
         - Configure paths for critical storage areas.
         - Generate and configure Docker secrets.
