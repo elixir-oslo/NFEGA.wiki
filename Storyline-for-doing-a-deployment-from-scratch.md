@@ -10,26 +10,26 @@
 ## Adapting the systems first before deploying service software
 
 - The Docker VM: 
-   - [[install list or required software (docker, postgres-client, python3, crypt4gh) | TSD required software installation]] Fabian
-   - [[make sure the system has access to proper entropy source | TSD Entropy ]] Dmytro
+   - [[install list or required software (docker, postgres-client, python3, crypt4gh) | TSD required software installation]]
+   - [[make sure the system has access to proper entropy source | TSD Entropy ]]
 - The proxy server: 
-   - [[install list of required software (docker, postgres-client) | Proxy required software installation]] Dmytro
-   - [[the proxy-server needs to be whitelisted to connect to both Rabbit MQ broker (still whitelisted). | Proxy server whitelisting ]] Milen
-   - [[Request an TSD File API key (see docker config) | TSD File API connectivity]] Milen
+   - [[install list of required software (docker, postgres-client) | Proxy required software installation]]
+   - [[the proxy-server needs to be whitelisted to connect to both Rabbit MQ broker (still whitelisted). | Proxy server whitelisting ]]
+   - [[Request an TSD File API key (see docker config) | TSD File API connectivity]]
  
 
 ## Preparing for services to be deployed and started
 - Initiate database schema from the Docker VM. Fabian.
 - Configure the virtual host in the TSD RabbitMQ broker. Fabian.
-- [[Interact with ELIXIR AAI to set up the proxy service with AAI authentication (needed for later config for Docker services). | ELIXIR AAI]] Dmytro.
+- [[Interact with ELIXIR AAI to set up the proxy service with AAI authentication (needed for later config for Docker services). | ELIXIR AAI]]
 - Initiate database schema from the Proxy server
 
 
 ## Install and configure micro-service NFEGA software 
 - The Docker VM:
    - Generate/restore master key pair and self signed DOA access key pair
-   - [[Import Docker images for the microservices into TSD and into Docker instance.| Import microservice images into TSD]] Kjell - ready for review - Reviewed (Dmytro). LGTM.
-   - [[Transfer the Docker Swarm template deployment YAML file from GitHub | Docker Swarm deployment file]]. Kjell - ready for review - Reviewed (Dmytro). Perhaps, we need to expand the section about YAML-file modification. For example, list which services exactly should be left.
+   - [[Import Docker images for the microservices into TSD and into Docker instance.| Import microservice images into TSD]] 
+   - [[Transfer the Docker Swarm template deployment YAML file from GitHub | Docker Swarm deployment file]].
    - Adopt the yaml template file to the Docker VM context
         - Configure env variables in YAML file.
         - Configure paths for critical storage areas.
