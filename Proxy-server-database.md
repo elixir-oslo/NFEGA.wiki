@@ -1,4 +1,4 @@
-The Proxy server needs PostgreSQL database in order to store/retrieve username mappings (ELIXIR AAI ID to CEGA ID). This is a temporary solution before ELIXIR AAI tokens start to incorporate CEGA linked identities. 
+The proxy server needs PostgreSQL database in order to store/retrieve username mappings (ELIXIR AAI ID to CEGA ID). This is a temporary solution before ELIXIR AAI tokens start to incorporate CEGA linked identities. 
 
 This PostgreSQL database is ordered from USIT. It's located outside TSD (because it doesn't store any sensitive information). The schema is very simple and can be populated using the following bash-script:
 
