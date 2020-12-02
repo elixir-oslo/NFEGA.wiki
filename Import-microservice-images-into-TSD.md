@@ -1,4 +1,4 @@
-# Current procedure for fetching and importing docker images
+# Current procedure for fetching and importing Docker images
 
 All the required microservices for the TSD docker VM are automatically built by the GitHub-DockerHub CI/CD framework and made available in the publicly available global Docker Hub (https://hub.docker.com). Since TSD does not allow direct internet access, and thus a `docker pull` command is not allowed, we need to import them manually into TSD following these steps:
 
@@ -8,7 +8,7 @@ All the required microservices for the TSD docker VM are automatically built by 
 4. The tgz files are then available on the inside in the `/tsd/pxx/data/durable/file-api` folder.
 5. From a command line in the Docker VM, run the necessary [docker load](https://docs.docker.com/engine/reference/commandline/load/) command to load the images into the Docker installation.
 
-## The actual microservice docker images to load
+## The actual microservice Docker images to load
 
 - Ingestion/Data-In pipeline microservices (current prod) - [Python version ](https://hub.docker.com/repository/docker/neicnordic/sda-pipeline) 
 - Ingestion/Data-In pipeline microservices (future prod) - [GO version](https://hub.docker.com/repository/docker/neicnordic/sda-pipeline)
