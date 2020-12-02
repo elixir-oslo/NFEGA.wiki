@@ -1,4 +1,4 @@
-Web-service on the Proxy server must use HTTPS to protect the web-traffic. It can be easily requested from Let's Encrypt authority (free of charge). Usually, it's done using the CertBot tool: https://certbot.eff.org/ This web-page contains all the details needed for obtaining an HTTPS certificate. 
+Web-service on the proxy server must use HTTPS to protect the web-traffic. It can be easily requested from Let's Encrypt authority (free of charge). Usually, it's done using the CertBot tool: https://certbot.eff.org/ This web-page contains all the details needed for obtaining an HTTPS certificate. 
 
 Running the certificate retrieval command (e.g. `sudo /usr/local/bin/certbot-auto certonly`) will produce a folder for the corresponding domain name, for example: `/etc/letsencrypt/live/ega.elixir.no/`.
 
@@ -21,4 +21,4 @@ This folder contains all required files, which they are stored in PEM format. Ho
 sudo openssl pkcs12 -export -out /etc/letsencrypt/live/ega.elixir.no/server.p12 -in /etc/letsencrypt/live/ega.elixir.no/fullchain.pem -inkey /etc/letsencrypt/live/ega.elixir.no/privkey.pem -passout pass:<CERT_PASSPHRASE>
 ```
 
-Then `server.p12` file can be injected to the Proxy web-service Docker container as a secret (see further).
+Then `server.p12` file can be injected to the proxy web-service Docker container as a secret (see further).
