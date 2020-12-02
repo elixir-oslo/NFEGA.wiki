@@ -13,7 +13,7 @@
    - [[Install list or required software (docker, postgres-client, python3, crypt4gh). | TSD required software installation]]
    - [[Make sure the system has access to proper entropy source. | TSD Entropy ]]
 - The proxy server: 
-   - [[Install list of required software (docker, postgres-client). | Proxy required software installation]]
+   - [[Install list of required software (docker, postgres-client). | Proxy required software installation]] Make sure that `openssl` tool is available (usually, it's pre-installed with major Linux distributions).
    - [[The proxy-server needs to be whitelisted to connect to both Rabbit MQ broker (still whitelisted). | Proxy server whitelisting ]]
    - [[Request an TSD File API key (see docker config). | TSD File API connectivity]]
  
