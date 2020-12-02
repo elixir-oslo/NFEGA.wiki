@@ -21,4 +21,6 @@ This folder contains all required files, which they are stored in PEM format. Ho
 sudo openssl pkcs12 -export -out /etc/letsencrypt/live/ega.elixir.no/server.p12 -in /etc/letsencrypt/live/ega.elixir.no/fullchain.pem -inkey /etc/letsencrypt/live/ega.elixir.no/privkey.pem -passout pass:<CERT_PASSPHRASE>
 ```
 
-Then `server.p12` file can be injected to the proxy web-service Docker container as a secret (see further).
+Then `server.p12` file can be injected into the proxy web-service Docker container as a secret (see further).
+
+P.S. Note that Let's Encrypt certificates are valid only for 3 months. One week before the expiration, the administrator gets an automatic email reminder from Let's Encrypt to renew the certificate. It can be done using the same tool (CertBot).
