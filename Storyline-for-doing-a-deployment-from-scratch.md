@@ -20,7 +20,7 @@
 
 ## Preparing for services to be deployed and started
 - [[Initiate database schema from the Docker VM.| Services Deployment]] Fabian.
-- [[Configure the virtual host in the TSD RabbitMQ broker | Service Deployment ]]. Fabian.
+- [[Configure the virtual host in the TSD RabbitMQ broker | Services Deployment ]]. Fabian.
 - [[Interact with ELIXIR AAI to set up the proxy service with AAI authentication (needed for later config for Docker services). | ELIXIR AAI]]
 - [[Initiate database schema for the proxy server. | Proxy server database]]
 
