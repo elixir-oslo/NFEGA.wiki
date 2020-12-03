@@ -11,7 +11,7 @@ Docker secrets are created with the `docker secret create` command, for example:
 sudo docker secret create ega.sec.pem ega-configuration/ega.sec.pem
 ```
 
-The complete `docker-stack.yml` file on a TSD docker VM should look like this:
+The complete `docker-stack.yml` file on a TSD docker VM should look like this (the configuration below is for Go Data-In microservices and Java Data-Out microservice):
 ```
 version: '3.3'
 
