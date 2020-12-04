@@ -15,6 +15,8 @@
 - The proxy server: 
    - [[Install list of required software (docker, postgres-client). | Proxy required software installation]] Make sure that `openssl` tool is available (usually, it's pre-installed with major Linux distributions).
    - [[The proxy-server needs to be whitelisted to connect to both Rabbit MQ broker (still whitelisted). | Proxy server whitelisting ]]
+   - [[Prepare a non-priveleged user for the services to run as| Proxy service user ]]
+   - [[Arrange for devops team to access server and maintain service installation| Proxy server access]]
    - [[Request an TSD File API key (see docker config). | TSD File API connectivity]]
  
 
