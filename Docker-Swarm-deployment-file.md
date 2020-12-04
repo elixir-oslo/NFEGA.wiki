@@ -13,6 +13,13 @@ There is only one version-controlled Docker Swarm deployment file for all the se
 
 ## Modify the file:
 
+Depending on the context, modify the file to:
 1. Enable only the relevant services, disable irrelevant services.
-2. Configure ENVIRONMENT variables settings (separate doc page).
-3. Configure special mount paths (separate doc page).
+2. Configure ENVIRONMENT variables settings.
+3. Configure special mount paths (if applicable).
+4. Facilitate needed secrets to the docker instance.
+
+See separate page for doing these modfications for the "TSD VM backend" context.
+
+
+
