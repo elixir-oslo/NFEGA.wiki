@@ -2,7 +2,7 @@
 
 The master key is the key that is used to decrypt archived files. It's the most important part of the instance. If the master key is lost, then all the access to the data is lost as well.
 
-The master key can be generated using the pre-installed Crypt4GH tool (check previous steps): `crypt4gh generate -n <NAME> -p <PASSPHRASE>`. This will produce a key-pair. The public key will be listed publicly on the NFEGA portal and will be used by the users to encrypt data. The private key will be stored inside TSD and used by microservices to decrypt the data. This should be generated only inside in order to enforce security and reduce the risks of key leakage. The passphrase should be stored in a separate file (note that this file should **not** end with a newline). 
+The master key can be generated using the pre-installed Crypt4GH tool (check previous steps): `crypt4gh generate -n <NAME>`. This will produce a key-pair. The public key will be listed publicly on the NFEGA portal and will be used by the users to encrypt data. The private key will be stored inside TSD and used by microservices to decrypt the data. This should be generated only inside in order to enforce security and reduce the risks of key leakage. The passphrase should be stored in a separate file (note that this file should **not** end with a newline). 
 
 ## JWT signing/validation key pair
 
