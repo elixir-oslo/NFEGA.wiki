@@ -36,6 +36,7 @@
         - Configure env variables in the YAML file.
         - Configure paths for critical storage areas.
         - Generate and configure Docker secrets.
+   - Run `docker swarm init` (only the first time).
    - Run `docker stack deploy`.
 
 - The proxy server:
@@ -44,7 +45,8 @@
    - [Retrieve Docker YAML template deployment file.](https://github.com/neicnordic/LocalEGA-deploy-swarm/)
    - [[Adopt the YAML template file to the proxy server context: | Proxy server Docker Stack file]]
         - Configure env variables in the YAML file.
-        - Generate and configure Docker secrets.   
+        - Generate and configure Docker secrets.
+   - Run `docker swarm init` (only the first time).
    - Run `docker stack deploy`.
 
 
