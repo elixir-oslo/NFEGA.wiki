@@ -17,6 +17,7 @@
    - [[The proxy-server needs to be whitelisted to connect to both Rabbit MQ broker (still whitelisted). | Proxy server whitelisting ]]
    - [[Prepare a non-priveleged user for the services to run as| Proxy service user ]]
    - [[Arrange for devops team to access server and maintain service installation| Proxy server access]]
+   - [[Request from TSD configuration for project| TSD NFGA Project Setup]]
    - [[Request an TSD File API key (see docker config). | TSD File API connectivity]]
  
 
