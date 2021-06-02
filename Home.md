@@ -50,6 +50,7 @@ Some keywords on topics that should be covered:
 * https://github.com/uio-bmi/TSD-File-API-client
 * https://github.com/uio-bmi/TSD-File-API-stub
 * https://github.com/uio-bmi/LocalEGA-TSD-proxy
+* https://github.com/uio-bmi/NFEGA-webpages
 * https://github.com/uio-bmi/mq-interceptor
 * https://github.com/uio-bmi/localega-broker
 * https://github.com/neicnordic/LocalEGA-deploy-swarm/
