@@ -42,18 +42,18 @@ Some keywords on topics that should be covered:
 
 
 ### List of code repositories
-* https://github.com/elixir-oslo/crypt4gh
-* https://github.com/elixir-oslo/lega-commander
-* https://github.com/elixir-oslo/clearinghouse
+* https://github.com/elixir-oslo/crypt4gh (GO version, admins: Ahmed, Kjell, Stefan, Johan)
+* https://github.com/elixir-oslo/lega-commander (GO version, No access! )
+* https://github.com/elixir-oslo/clearinghouse (Java, admins [Ahemd , Kjell], maintainers [Stefan, Johan]
 * https://github.com/elixir-oslo/lega-utils contains utils.py script used in Manual Data-Out, most recent version is inside p969, latest changes must be updated to github.
-* https://github.com/uio-bmi/crypt4gh
-* https://github.com/uio-bmi/TSD-File-API-client
-* https://github.com/uio-bmi/TSD-File-API-stub
-* https://github.com/uio-bmi/LocalEGA-TSD-proxy
-* https://github.com/uio-bmi/NFEGA-webpages
-* https://github.com/uio-bmi/mq-interceptor
-* https://github.com/uio-bmi/localega-broker
-* https://github.com/neicnordic/LocalEGA-deploy-swarm/
-* https://github.com/neicnordic/sda-pipeline
-* https://github.com/neicnordic/sda-doa
-* https://github.com/neicnordic/sda-db
+* https://github.com/uio-bmi/crypt4gh (Java, Kjell maintainer)
+* https://github.com/uio-bmi/TSD-File-API-client (Java, localega team maintainer [Kjell, Ahmed, Fabian, Milen])
+* https://github.com/uio-bmi/TSD-File-API-stub (Java , localega team maintainer [Kjell, Ahmed, Fabian, Milen])
+* https://github.com/uio-bmi/LocalEGA-TSD-proxy (Java , localega team admin [Kjell, Ahmed, Fabian, Milen], write access Arash)
+* https://github.com/uio-bmi/NFEGA-webpages (Mostly wiki , localega team maintainer [Kjell, Ahmed, Fabian, Milen])
+* https://github.com/uio-bmi/mq-interceptor (GO, localega team maintainer [Kjell, Ahmed, Fabian, Milen])
+* https://github.com/uio-bmi/localega-broker (RMQ config/Shell , localega team maintainer [Kjell, Ahmed, Fabian, Milen]) 
+* https://github.com/neicnordic/LocalEGA-deploy-swarm/ (Java, sda-dev-collab team admin [Kjell, Arash, Ahmed, Fabian] )
+* https://github.com/neicnordic/sda-pipeline (GO, sda-dev-collab team admin [Kjell, Arash, Ahmed, Fabian])
+* https://github.com/neicnordic/sda-doa ( Java, sda-dev-collab team admin [Kjell, Arash, Ahmed, Fabian] )
+* https://github.com/neicnordic/sda-db (postgres/entrypoint.sh/configs, sda-dev-collab team admin [Kjell, Arash, Ahmed, Fabian])
