@@ -1,4 +1,8 @@
-# Welcome to the NFEGA deployment docs wiki!
+# Welcome to the FEGA Norway team wiki 
+
+(Formerly a more deployment docs focussed wiki only, that content is still here :))
+
+This wiki is meant to be the central hub for the team, to find pointers for resources and docuementation from here. That does not mean that all docs should be wiki pages, they will created by many sources in different systems, but the FEGA Norway team should make this "the go to place" to find an overview and how to dig more into details, either here or in other locations. 
 
 ### Overview intro docs
 * [[ An overview description of what is needed to deploy from scratch | Storyline for doing a deployment from scratch ]]
