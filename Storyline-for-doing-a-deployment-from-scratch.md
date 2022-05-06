@@ -4,7 +4,7 @@
 - The TSD project needs to have a separate VM for hosting the microservices inside the project.
 - The setup needs a PostgreSQL database, and this would normally be ordered as a service from USIT.
 - The setup depends on a proxy server that is web accessible and allowed to interface with TSD File API and TSD RabbitMQ broker.
-- For storing mappings of ELIXIR AAI IDs and CEGA user IDs (may be obsolete in near future) another PostgreSQL database is needed.
+- For storing mappings of ELIXIR AAI IDs and CEGA user IDs (may be obsolete in near future) another PostgreSQL database is needed for the services on the proxy server.
 
 
 ## Adapting the systems first before deploying service software
