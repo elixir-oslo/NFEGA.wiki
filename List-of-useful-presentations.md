@@ -1,0 +1,5 @@
+Here's a collection of useful presentations given at different occations that can serve as an introduction/background to FEGA Norway:
+
+* [Federated EGA Norway - a controlled access archival service for FAIR sharing of Norwegian human genome and phenome data](https://docs.google.com/presentation/d/1wgRbtyCk8Qtj2qrR1YJFVVeqXTyDqovewAS2w6gsnXg/edit#slide=id.g122fb39e25e_0_12)
+* [FEGA Norway slide deck](https://docs.google.com/presentation/d/1Ys-h9m8pYP6qkGnnYR7AlpL0REcFcgXWH6AZ6QCa5jk/edit?pli=1#slide=id.gde8aa033fe_2_4)
+* [Technical overview FEGA Norway](https://docs.google.com/presentation/d/1WtHfwOgWmY4JE5XROZdFULP40hgIgMo1qKvqq258ySI/edit#slide=id.g1216cbe5e36_0_690)
