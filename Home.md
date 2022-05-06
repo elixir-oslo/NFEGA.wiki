@@ -6,6 +6,10 @@ This wiki is meant to be the central hub for the team, to find pointers for reso
 
 ### Overview intro docs
 * [[Architecture overview | Architecture overview]]
+* [[List of useful presentations]]
+* FEGA Norway production web site: https://ega.elixir.no
+* FEGA Norway test stack web site: https://tryggve.tsd.usit.uio.no
+* [[Installation/access details]] prod vs test vs dev vs github
 
 ### Deployment docs
 * [[ An overview description of what is needed to deploy from scratch | Storyline for doing a deployment from scratch ]]
@@ -35,3 +39,8 @@ This wiki is meant to be the central hub for the team, to find pointers for reso
 * https://github.com/neicnordic/sda-pipeline (GO, sda-dev-collab team admin [Kjell, Arash, Ahmed, Fabian])
 * https://github.com/neicnordic/sda-doa ( Java, sda-dev-collab team admin [Kjell, Arash, Ahmed, Fabian] )
 * https://github.com/neicnordic/sda-db (postgres/entrypoint.sh/configs, sda-dev-collab team admin [Kjell, Arash, Ahmed, Fabian])
+
+### Additional documentation lists
+* [[Standard Operating Procedure docs]] 
+* [[Agreement templates]]
+* [[Security and Data Protection docs]]
