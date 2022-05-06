@@ -5,38 +5,12 @@
 This wiki is meant to be the central hub for the team, to find pointers for resources and docuementation from here. That does not mean that all docs should be wiki pages, they will created by many sources in different systems, but the FEGA Norway team should make this "the go to place" to find an overview and how to dig more into details, either here or in other locations. 
 
 ### Overview intro docs
+* Architecture overview
+
+### Deployment docs
 * [[ An overview description of what is needed to deploy from scratch | Storyline for doing a deployment from scratch ]]
+* [[ Index page for different deployment parts | Index deployment ]] 
 
-Some keywords on topics that should be covered:
-
-### Architecture overview
-* Naming conventions
-
-### NFEGA USIT server
-* Docker setup
-* Web setup
-* Proxy services
-* Configuration
-  * Connectivity to CEGA
-  * Database connectivity
-
-
-### NFEGA TSD project backend server
-* [[Docker setup|Proxy-server-deployment-and-configuration]]
-* Installation of microservices
-* Configuration
-* Deployment of keys (vault, self-signed messages)
-* Configuration of host, docker, services
-  * Connectivity to NFEGA USIT server (proxy)
-  * Database connectivity
-
-### Automation
-* A Makefile exists for some parts
-* Ansible an option 
-
-### Maintenance of secrets
-* Overview of secrets used by the system
-* Secure solution for storing them and provide access to people that need it.
 
 ### Relevant external documentation links
 * CRG’s documentation page: https://localega.readthedocs.io/en/latest/
