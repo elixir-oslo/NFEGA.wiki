@@ -2,7 +2,7 @@ As we've seen in the other intro pages, FEGA Norway is a distributed architectur
 
 To develop, test and operate FEGA Norway, we need to have multiple deployments for different purposes, and it's then key to understand which resources (microservices/instances/dbs/users) at the different locations that are linked together to constitute the deployment of one specific FEGA Norway stack for a given purpose. 
 
-Production and test stack, tests run in GitHub, local installation on dev computer/server 
+4 immediate different installations of the FEGA Norway stack would be: the production and test stacks, tests run in GitHub, local installation on dev computer/server. 
 
 ### Production installation
 The stable deployment used to serve production data.
