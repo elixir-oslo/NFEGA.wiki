@@ -10,6 +10,7 @@ This wiki is meant to be the central hub for the team, to find pointers for reso
 * FEGA Norway production web site: https://ega.elixir.no
 * FEGA Norway test stack web site: https://tryggve.tsd.usit.uio.no
 * [[Installation/access details]] prod vs test vs dev vs github
+* [[Federated EGA governance structure]]
 
 ### Deployment docs
 * [[ An overview description of what is needed to deploy from scratch | Storyline for doing a deployment from scratch ]]
