@@ -1,6 +1,6 @@
 
 ### Helpdesk - data processing 
-* Submission process SOPs, FEGA Norway and Central EGA versions
+* Submission process SOPs, [FEGA Norway doc](https://docs.google.com/document/d/1X3tcgyshXLNKXQEP9DapRHceEWdujqwJtN5Hy1CT2-g/edit#) and Central EGA doc (linked in FEGA Norway version)
 * [Manual DAC approval procedure NGEFA MS1 v.2021-11-18.pdf](https://drive.google.com/file/d/1Q7XHVAuEKuZRoGEnhGlFCzf81AVOphT2/view?usp=sharing)
 * [Manual Data-Out procedure NFEGA MS1 v.2021-11-18.pdf](https://drive.google.com/file/d/18-nh0qs_fPsz7rT808SuOtQVEU7jaKG2/view?usp=sharing)
 
