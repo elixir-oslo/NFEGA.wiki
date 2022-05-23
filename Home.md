@@ -18,6 +18,7 @@ This wiki is meant to be the central hub for the team, to find pointers for reso
 
 
 ### Relevant external documentation links
+* TSD file API: https://data.tsd.usit.no/api/tsd-api-integration.html
 * CRG’s documentation page: https://localega.readthedocs.io/en/latest/
 * NeIC documentation page: https://neic-sda.readthedocs.io/en/latest/
 * Crypt4GH specification: http://samtools.github.io/hts-specs/crypt4gh.pdf
