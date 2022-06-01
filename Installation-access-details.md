@@ -7,7 +7,7 @@ To develop, test and operate FEGA Norway, we need to have multiple deployments f
 ### Production installation
 The stable deployment used to serve production data.
 
-* Trusted zone frontend: ega.elixir.no server hosed by USIT/UIO
+* Trusted zone frontend=proxy server: ega.elixir.no server hosed by USIT/UIO
 * Secure zone backend in TSD: p969 project, p969-docker-l VM with docker enabled
 * "norway2" CEGA RabbitMQ exchange and "norway2" nss-endpoint user
 * Relies on RMQ services of TSD
@@ -18,7 +18,7 @@ The stable deployment used to serve production data.
 ### Test installation 
 The staging deployment to test newer versions of microservices together in TSD. Any combiniation of microservices considered to be deployed in production, should be thoroughly tested in same combiniation in this stack first.
 
-* Trusted zone frontend: tryggve.tsd.usit.uio.no server hosed by USIT/UIO
+* Trusted zone frontend=proxy server: tryggve.tsd.usit.uio.no server hosed by USIT/UIO
 * Secure zone backend in TSD: p11 project, p11-lega-test VM with docker enabled
 * "norway1" CEGA RabbitMQ exchange and "norway1" nss-endpoint user
 * Relies on RMQ services of TSD
