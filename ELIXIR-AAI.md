@@ -13,3 +13,5 @@ Two configuration elements should be retrieved from this project:
 * OpenID secret key.
 
 These elements will be used in the microservices configuration at a later step. 
+
+Useful [link to admin ELIXIR AAI Relaying services](https://spreg.aai.elixir-czech.cz).
