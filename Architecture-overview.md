@@ -23,5 +23,5 @@ The main communication between micro services, across the zones and internally i
 
 ![image](https://user-images.githubusercontent.com/4224894/167109366-45af5273-ce54-4847-a4cc-9931232f013a.png)
 
-![image](https://user-images.githubusercontent.com/4224894/167109541-c41c0ee2-6f6b-49c5-abc6-0597ac8521df.png)
+<img src="https://user-images.githubusercontent.com/4224894/177732353-32261164-a505-4dba-bd6d-4f1f8513803a.jpg" alt="drawing" width="1000"/>
 
