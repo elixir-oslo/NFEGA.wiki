@@ -7,7 +7,7 @@ The master key can be generated using the pre-installed Crypt4GH tool (check pre
 ## JWT signing/validation key pair
 
 Normally, JWT access tokens for DOA will be signed by OpenID provider (like ELIXIR AAI). However, temporarily, we use self-signed tokens, because ELIXIR AAI is not technically capable (yet) to provide us with the tokens that would bear all required information. For this purpose there should be generated an RSA key pair:
-- `openssl genrsa -des3 -out private.pem 2048`
+- `openssl genrsa -des3 -out private.pem 2048` (Comment: probably without -des3 [encryption/password protection of key] when we use it together with ./utils.py script )
 - `openssl rsa -in private.pem -outform PEM -pubout -out public.pem`
 
 Then the private part will be used to self-sign the tokens and the public part will be used to validate them (see the further configuration of the microservices).
