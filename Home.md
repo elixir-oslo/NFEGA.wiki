@@ -27,7 +27,7 @@ This wiki is meant to be the central hub for the team, to find pointers for reso
 
 ### List of code repositories
 * https://github.com/elixir-oslo/crypt4gh (GO version, admins: Ahmed, Kjell, Stefan, Johan)
-* https://github.com/elixir-oslo/lega-commander (GO version, No access! )
+* https://github.com/elixir-oslo/lega-commander (GO version, admin: Kjell, write: Arash, Joshua, Kjetil Maintain: Ahmed. )
 * https://github.com/elixir-oslo/clearinghouse (Java, admins [Ahemd , Kjell], maintainers [Stefan, Johan]
 * https://github.com/elixir-oslo/lega-utils contains utils.py script used in Manual Data-Out, most recent version is inside p969, latest changes must be updated to github.
 * https://github.com/uio-bmi/crypt4gh (Java, Kjell maintainer)
