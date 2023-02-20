@@ -44,6 +44,10 @@ This wiki is meant to be the central hub for the team, to find pointers for reso
 * https://github.com/neicnordic/sda-db (postgres/entrypoint.sh/configs, sda-dev-collab team admin [Kjell, Arash, Ahmed, Fabian])
 
 ### Additional documentation lists
+<!-- Leave out for now
 * [[Standard Operating Procedure docs]] 
+-->
 * [[Agreement templates]]
+<!-- Leave out for now
 * [[Security and Data Protection docs]]
+-->
