@@ -5,3 +5,4 @@ Here's a collection of useful presentations given at different occations that ca
 * [Technical overview FEGA Norway](https://docs.google.com/presentation/d/1WtHfwOgWmY4JE5XROZdFULP40hgIgMo1qKvqq258ySI/edit#slide=id.g1216cbe5e36_0_690)
 * [FEGA Norway project presentation](https://docs.google.com/presentation/d/14biNP27f6EJbZoVKK0tLpkLT-jKjlnFC/edit?usp=drive_link&ouid=114799342580138617280&rtpof=true&sd=true) by Kjetil Klepper, with special focus on encryption and communication between services. (Note that it contains lots of animations that only work properly in PowerPoint)
 * [EGA Introduction](https://docs.google.com/presentation/d/1SbIPAoO7_AwJsNDb_B2GndDDeOxx0_he/edit?usp=drive_web&ouid=112794217218822427599&rtpof=true)
+* [FEGA Norway](https://docs.google.com/presentation/d/1vhWd_YiwwJpd06m9IKfW3fU9CFW0ypC5/edit#slide=id.p1)
