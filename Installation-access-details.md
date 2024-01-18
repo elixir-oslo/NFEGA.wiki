@@ -7,24 +7,24 @@ To develop, test and operate FEGA Norway, we need to have multiple deployments f
 ### Production installation
 The stable deployment used to serve production data.
 
-* Trusted zone frontend=proxy server: ega.elixir.no server hosed by USIT/UIO
-* Secure zone backend in TSD: p969 project, p969-docker-l VM with docker enabled
-* "norway2" CEGA RabbitMQ exchange and "norway2" nss-endpoint user
-* Relies on RMQ services of TSD
-* Relies on Postgres service of TSD both in Trusted and Secure zone 
+* Trusted zone frontend=proxy server: ega.elixir.no server hosted by USIT/UIO
+* Secure zone backend in TSD: p969 project, p969-containers VM with podman services enabled
+* "norway" CEGA RabbitMQ exchange and "norway" nss-endpoint user (using prod endpoints in config files)
+* Relies on RMQ services of TSD (in p01)
+* Relies on Postgres DB hotel service of TSD both in Trusted and Secure zone 
 * Utilize prod TSD-file-api for transfers (to p969 project)
 
 
 ### Test installation 
 The staging deployment to test newer versions of microservices together in TSD. Any combiniation of microservices considered to be deployed in production, should be thoroughly tested in same combiniation in this stack first.
 
-* Trusted zone frontend=proxy server: tryggve.tsd.usit.uio.no server hosed by USIT/UIO
-* Secure zone backend in TSD: p11 project, p11-lega-test VM with docker enabled
-* "norway1" CEGA RabbitMQ exchange and "norway1" nss-endpoint user
-* Relies on RMQ services of TSD
+* Trusted zone frontend=proxy server: tryggve.tsd.usit.uio.no server hosted by USIT/UIO
+* Secure zone backend in TSD: p2184 project, p2184-services-l VM with podman enabled
+* "norway" CEGA RabbitMQ exchange and "norway" nss-endpoint user (using test endpoints in config files)
+* Relies on RMQ services of TSD (in p01, but separate parallel configs/setup to prod)
 * Relies on Postgres service of TSD in Secure zone
 * Utilize a non-persistent standard postgres container in the Trusted zone (identity mapping at the Proxy server) 
-* Utilize prod TSD-file-api for transfers (to p11 project)
+* Utilize prod TSD-file-api for transfers (to p2184 project)
 
 
 ### GitHub nightly integration test
@@ -41,10 +41,10 @@ Link to repo [neic-nordic/LocalEGA-deploy-swarm](https://github.com/neicnordic/L
 * Relies on FEGA Norway specific RMQ container 
 * Utilize a non-persistent standard postgres container in the Trusted zone (identity mapping at the Proxy server) 
 * Utilize neic-nordic/sda-db container for non-persistent postgres server in Secure zone
-* "norway1" CEGA RabbitMQ exchange and "norway1" nss-endpoint user
+* "norway" CEGA RabbitMQ exchange and "norway" nss-endpoint user in test CEGA servers (has this been updated?)
 * Utilize a "TSD-stub-code" container to mimic minimal TSD-file-api functionality needed for the integration test
 
 
 ### Local dev deployment
 
-Some notes here how one could install a stack locally based on different repos / integration tests available (both FEGA Norway and neic-nordic origin)
+Some notes here how one could install a stack locally based on different repos / integration tests available (both FEGA Norway and neic-nordic origin). NB! The new FEGA-Norway mono-repo will soon facilitate easier testing during development locally on your own system.
