@@ -39,6 +39,7 @@ This wiki is meant to be the central hub for the team, to find pointers for reso
 * https://github.com/uio-bmi/mq-interceptor (GO, localega team maintainer [Kjell, Ahmed, Fabian, Milen])
 * https://github.com/uio-bmi/localega-broker (RMQ config/Shell , localega team maintainer [Kjell, Ahmed, Fabian, Milen]) 
 * https://github.com/neicnordic/LocalEGA-deploy-swarm/ (Java, sda-dev-collab team admin [Kjell, Arash, Ahmed, Fabian] )
+* https://github.com/uio-bmi/LocalEGA-deploy-swarm-fork (further develop repo above to deploy on devs own laptops)
 * https://github.com/neicnordic/sda-pipeline (GO, sda-dev-collab team admin [Kjell, Arash, Ahmed, Fabian])
 * https://github.com/neicnordic/sda-doa ( Java, sda-dev-collab team admin [Kjell, Arash, Ahmed, Fabian] )
 * https://github.com/neicnordic/sda-db (postgres/entrypoint.sh/configs, sda-dev-collab team admin [Kjell, Arash, Ahmed, Fabian])
