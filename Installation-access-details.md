@@ -47,4 +47,4 @@ Link to repo [neic-nordic/LocalEGA-deploy-swarm](https://github.com/neicnordic/L
 
 ### Local dev deployment
 
-Some notes here how one could install a stack locally based on different repos / integration tests available (both FEGA Norway and neic-nordic origin). NB! The new FEGA-Norway mono-repo will soon facilitate easier testing during development locally on your own system.
+Some notes here how one could install a stack locally based on different repos / integration tests available (both FEGA Norway and neic-nordic origin). NB! The new FEGA-Norway mono-repo will soon facilitate easier testing during development locally on your own system: https://github.com/ELIXIR-NO/FEGA-Norway.
